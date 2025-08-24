@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio — Gabriel Pereira Barroso</title>
+  <meta name="description" content="Portfólio de Design, Motion e Audiovisual de Gabriel Pereira Barroso." />
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --card: #16181d;
+      --text: #f4f6f8;
+      --muted: #9aa3ad;
+      --accent: #7c5cff;
+      --accent-2: #00e0a4;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; }
+    a { color: var(--accent-2); text-decoration: none; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    header { display:flex; flex-wrap:wrap; align-items:center; gap: 18px; padding: 28px 0 10px; }
+    .avatar { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg,var(--accent),var(--accent-2)); display:grid; place-items:center; font-weight:700; }
+    .title h1 { margin:0; font-size: clamp(26px, 4vw, 36px); }
+    .title p { margin:6px 0 0; color: var(--muted); }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)); border:1px solid rgba(255,255,255,.08); border-radius: var(--radius); padding: 18px; margin-top: 20px; }
+    h2 { font-size: clamp(20px, 3vw, 26px); margin: 8px 0 12px; }
+    .pill { display:inline-block; padding:6px 10px; border-radius:999px; background: rgba(0,224,164,.14); border:1px solid rgba(0,224,164,.28); color:#b7ffee; font-size:12px; margin:4px 6px 0 0; }
+    .resume dl { display:grid; grid-template-columns: 160px 1fr; gap:8px 16px; margin:0; }
+    .resume dt { color: var(--muted); }
+    .gallery, .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .gallery figure, .videos figure { margin: 0; }
+    .gallery img, .videos video {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      display: block;
+      border:1px solid rgba(255,255,255,.08);
+    }
+    footer { color: var(--muted); text-align:center; padding: 32px 0 12px; }
+    nav.sticky { position: sticky; top: 0; background: linear-gradient(180deg, rgba(15,15,18,.96), rgba(15,15,18,.7)); padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.06); backdrop-filter: blur(10px); z-index: 10; }
+    nav.sticky .actions a { margin-right: 14px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <nav class="sticky">
+    <div class="container actions">
+      <a href="#sobre">Sobre</a>
+      <a href="#galeria">Imagens</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </nav>
+  <main class="container">
+    <header>
+      <div class="avatar">GB</div>
+      <div class="title">
+        <h1>Gabriel Pereira Barroso</h1>
+        <p>Design • Edição de fotos e vídeos • Motion em desenvolvimento</p>
+      </div>
+    </header>
+
+    <section id="sobre" class="card resume">
+      <h2>Sobre & Currículo</h2>
+      <p>Estudante de Design com foco em criação visual, edição de imagens, vídeos e animações. Experiência prática com ferramentas de design e produção audiovisual, sempre em busca de atualização e aperfeiçoamento em softwares criativos.</p>
+      <div class="card">
+        <h3>Formação</h3>
+        <ul>
+          <li>UNISO — Design (noturno, em curso)</li>
+          <li>Motion Design — Layer Lemonade (on-line, em curso)</li>
+          <li>Inglês Avançado — Wizard (concluído)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Habilidades</h3>
+        <div>
+          <span class="pill">Photoshop</span>
+          <span class="pill">Premiere</span>
+          <span class="pill">Sony Vegas</span>
+          <span class="pill">After Effects (em dev.)</span>
+          <span class="pill">Illustrator (em dev.)</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="card">
+      <h2>Galeria de Imagens</h2>
+      <div class="gallery">
+        <figure><img src="img_1.jpeg" alt="Peça publicitária – Hershey's + Ovomaltine" /><figcaption>Peça publicitária – Hershey's + Ovomaltine</figcaption></figure>
+        <figure><img src="img_2.jpeg" alt="Arte de jogo — Você tem certeza de suas escolhas?" /><figcaption>Arte de jogo — “Você tem certeza de suas escolhas?”</figcaption></figure>
+        <figure><img src="img_3.jpeg" alt="Peça publicitária — Milky Moo Americana" /><figcaption>Peça publicitária — Milky Moo (Americana)</figcaption></figure>
+        <figure><img src="img_4.jpeg" alt="Arte comemorativa — Dia das Mães" /><figcaption>Arte comemorativa — Dia das Mães</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="videos" class="card">
+      <h2>Vídeos</h2>
+      <div class="videos">
+        <figure><video src="video_1.mp4" controls playsinline></video><figcaption>Projeto de vídeo 1</figcaption></figure>
+        <figure><video src="video_2.mp4" controls playsinline></video><figcaption>Projeto de vídeo 2</figcaption></figure>
+        <figure><video src="video_3.mp4" controls playsinline></video><figcaption>Projeto de vídeo 3</figcaption></figure>
+        <figure><video src="video_4.mp4" controls playsinline></video><figcaption>Projeto de vídeo 4</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="contato" class="card">
+      <h2>Contato</h2>
+      <p>📞 <a href="tel:+5515991109314">(15) 99110-9314</a> · ✉️ <a href="mailto:barrosogabriel2007@gmail.com">barrosogabriel2007@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>© 2025 Gabriel Pereira Barroso — Portfólio</footer>
+</body>
+</html>
